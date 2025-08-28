@@ -44,10 +44,7 @@ Aspiring Data Scientist | ML & AI Enthusiast
 ![Linux](https://img.shields.io/badge/-Linux-FCC624?logo=linux&logoColor=black)  
 
 
-![snake gif](https://github.com/Athar-cell/Athar-cell/blob/output/github-contribution-grid-snake.svg)
-[![GitHub Streak](https://streak-stats.demolab.com/?user=Athar-cell&theme=tokyonight)](https://git.io/streak-stats)
 
-![trophy](https://github-profile-trophy.vercel.app/?username=Athar-cell&theme=tokyonight)
 
 
 ---
