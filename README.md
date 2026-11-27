@@ -53,10 +53,13 @@ I'm especially interested in turning ideas into working products — from **retr
 
 
 
----
-
-## 📊 GitHub Stats:
-![Athar's GitHub stats](https://github-readme-stats.vercel.app/api?username=Athar-cell&show_icons=true&theme=tokyonight)  
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Athar-cell&layout=compact&theme=tokyonight)  
 
 ---
+
+## 📊 GitHub at a glance
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Athar-cell&show_icons=true&hide_title=true&include_all_commits=true&rank_icon=github&theme=tokyonight&hide_border=true" alt="GitHub profile stats for Athar-cell" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Athar-cell&layout=compact&langs_count=6&theme=tokyonight&hide_border=true" alt="Most used languages in Athar-cell repositories" height="165" />
+</p>
+
