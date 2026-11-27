@@ -1,13 +1,19 @@
-## Hi there 👋
+# Hi 👋, I'm Athar Sharma
 
-# Hi 👋, I'm Athar Sharma  
-Aspiring Data Scientist | ML & AI Enthusiast  
+### AI / ML Engineer • Data Science • GenAI • Backend
 
-- 🔭 I’m currently working on **Machine Learning Projects**  
-- 🌱 I’m learning **Data Science, Deep Learning, and DSA**  
-- 💬 Ask me about **Python, ML, SQL**  
-- 📫 Reach me at **atharsharma86@gmail.com**  
-- ⚡ Fun fact: I love cars & Computational Neuroscience  
+I build **AI-powered software systems**, with a focus on **machine learning, semantic search, LLM applications, and backend engineering**.
+
+I'm especially interested in turning ideas into working products — from **retrieval and recommendation systems** to **tool-using agents, APIs, and data-driven applications**.
+
+- 🔭 Building practical **AI/ML & GenAI projects**
+- 🧠 Learning and working with **LLMs, RAG, embeddings, agents, and deep learning**
+- ⚙️ Building backend systems with **Python, APIs, databases, and distributed-system concepts**
+- 📊 Strong interest in **machine learning, data science, and intelligent systems**
+- 🚀 Currently focused on building projects that are **useful, measurable, and production-oriented**
+- 💬 Ask me about **Python, ML, SQL, LLMs, RAG, semantic search, or backend systems**
+- 📫 **atharsharma86@gmail.com**
+
 
 ---
 
